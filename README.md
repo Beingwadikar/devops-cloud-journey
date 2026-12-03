@@ -1,4 +1,4 @@
-DevOps & Cloud Journey
+Cloud & DevOps Journey
 
 BSc Cs final-year student learning DevOps and Cloud from scratch. This repository contains my daily work, notes, and projects.
 
