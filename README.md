@@ -1,28 +1,28 @@
-# DevOps & Cloud Journey
+DevOps & Cloud Journey
 
-BSc.Cs final-year student learning DevOps and Cloud from scratch.
-Is repo mein mera roz ka kaam, notes aur projects hain.
+BSc Cs final-year student learning DevOps and Cloud from scratch. This repository contains my daily work, notes, and projects.
 
-## Goal
-3 months mein 3 projects banana:
-1. Notes API (Docker + AWS + GitHub Actions)
-2. Terraform + Monitoring
-3. Cloud Waste Guard (AWS ka bekar kharcha dhoondhne wala tool)
+Goal
 
-## Progress
-- [ ] Basics (Linux, Git, Networking, Python, AWS)
-- [ ] Project 1: Notes API
-- [ ] Project 2: Terraform + Monitoring
-- [ ] Project 3: Cloud Waste Guard
+Build 3 projects in 3 months:
 
-## Folders
-- `docs/` : roz ke notes aur screenshots
-- `project-1-notes-api/`
-- `project-2-terraform/`
-- `project-3-cloud-waste-guard/`
+Notes API (Docker + AWS + GitHub Actions)
+Terraform + Monitoring
+Cloud Waste Guard (A tool to find unnecessary AWS expenses)
+Progress
+Basics (Linux, Git, Networking, Python, AWS)
+Project 1: Notes API
+Project 2: Terraform + Monitoring
+Project 3: Cloud Waste Guard
+Folders
+docs/ : Daily notes and screenshots
+project-1-notes-api/
+project-2-terraform/
+project-3-cloud-waste-guard/
+Tech
 
-## Tech
 Linux, Git, Python, Docker, AWS, Terraform, GitHub Actions
 
-## Contact
+Contact
+
 GitHub: Beingwadikar
