@@ -16,22 +16,22 @@ Next:
 - Python Basics
 
 
-## Din 3
+## Day 3
 
-Kya kiya:
-- Python basics seekhi
-- hello.py banaya
-- basics.py banaya
-- idle_checker.py banaya
-- notes_cli.py banaya
+What I did:
+- Learned Python basics
+- Created hello.py
+- Created basics.py
+- Built idle_checker.py
+- Built notes_cli.py
 
-Kya seekha:
-- Variable ek dabba hai
-- Loop repeat karta hai
-- if/else faisla leta hai
-- Function ek kaam ko naam deta hai
-- List multiple values rakhti hai
-- Dictionary key-value store karti hai
+What I learned:
+- A variable stores a value, like a box
+- A loop repeats a task
+- if/else makes decisions
+- A function gives a name to a task so I can reuse it
+- A list holds multiple values
+- A dictionary stores key-value pairs
 
-Kal ka plan:
-- AWS basics
+Next:
+- AWS Basics
