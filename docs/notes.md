@@ -46,9 +46,25 @@
 
 **Next:** AWS basics, budget alerts, EC2, and SSH.
 
-| Day | Topic | Status |
-|-----|-------|--------|
-| 1 | Setup: GitHub, Git, Ubuntu (WSL) | Done |
-| 2 | Linux and Git practice, networking | Done |
-| 3 | Python basics, mock idle checker | Done |
-| 4 | AWS account, budget alert, EC2 and SSH | In progress |
+## Day 4: AWS Account, Budget Alert and EC2
+
+**What I did:** Created an AWS Free plan account, enabled MFA, configured a zero-spend budget, launched an EC2 instance, connected with SSH and terminated it.
+
+**What I learned:**
+- EC2 provides virtual servers in AWS.
+- SSH key pairs are used for secure login.
+- Security groups control network access.
+- Terminating unused resources helps avoid costs.
+
+**Problem faced:** SSH connection initially failed and instance termination was confusing.
+
+**How I solved it:** Verified security group settings, used the correct key pair and terminated the instance from the AWS Console.
+
+**Next:** Day 5: IAM User and AWS CLI.
+| Day | Topic                                  |    Status    |
+|-------------------------------------------------------------|
+|  1  | Setup: GitHub, Git, Ubuntu (WSL)       |     Done     |
+|  2  | Linux and Git practice, networking     |     Done     |
+|  3  | Python basics, mock idle checker       |     Done     |
+|  4  | AWS account, budget alert, EC2 and SSH |     Done     |
+|  5  |                                        |              |

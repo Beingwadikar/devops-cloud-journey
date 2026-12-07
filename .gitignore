@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
 notes.json
+*.pem
+*.key
+.env
