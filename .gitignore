@@ -1,6 +1,5 @@
-.venv/
-__pycache__/
-notes.json
-*.pem
-*.key
-.env
+.aws/
+credentials
+*accessKeys*.csv
+rootkey.csv
+aws-practice/.venv/

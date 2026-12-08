@@ -12,6 +12,7 @@
 
 **Next:** Linux and Git practice, networking basics.
 
+
 ## Day 2: Linux and Git Practice
 
 **What I did:** Practiced Linux commands, tested networking with ping and curl, cloned the repository, and made my first Git commit and push.
@@ -27,6 +28,7 @@
 **How I solved it:** Configured Git identity using git config --global.
 
 **Next:** Python basics.
+
 
 ## Day 3: Python Basics
 
@@ -46,6 +48,7 @@
 
 **Next:** AWS basics, budget alerts, EC2, and SSH.
 
+
 ## Day 4: AWS Account, Budget Alert and EC2
 
 **What I did:** Created an AWS Free plan account, enabled MFA, configured a zero-spend budget, launched an EC2 instance, connected with SSH and terminated it.
@@ -61,10 +64,30 @@
 **How I solved it:** Verified security group settings, used the correct key pair and terminated the instance from the AWS Console.
 
 **Next:** Day 5: IAM User and AWS CLI.
+
+
+## Day 5: IAM, AWS CLI and First Boto3 Scan
+
+**What I did:** Created IAM users (devops-learner with MFA and cli-readonly), installed AWS CLI v2, configured a readonly profile, and ran my first boto3 EC2 scan.
+
+**What I learned:**
+- Root accounts should be used only for setup and emergencies.
+- IAM users provide controlled access to AWS resources.
+- Read-only permissions protect resources from accidental changes.
+- Access keys must be stored securely and never committed to GitHub.
+
+**Problem faced:** AWS CLI installation and Git synchronization issues.
+
+**How I solved it:** Installed AWS CLI manually, configured the readonly profile, and fixed the Git repository state before continuing.
+
+**Next:** Day 6: Terraform basics.
+
+ 
 | Day | Topic                                  |    Status    |
 |-------------------------------------------------------------|
 |  1  | Setup: GitHub, Git, Ubuntu (WSL)       |     Done     |
 |  2  | Linux and Git practice, networking     |     Done     |
 |  3  | Python basics, mock idle checker       |     Done     |
 |  4  | AWS account, budget alert, EC2 and SSH |     Done     |
-|  5  |                                        |              |
+|  5  | IAM, AWS CLI and boto3 scan            |     Done     |
+ 
