@@ -3,3 +3,11 @@ credentials
 *accessKeys*.csv
 rootkey.csv
 aws-practice/.venv/
+# Terraform state & provider plugins
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraformrc
+terraform.rc
