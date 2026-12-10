@@ -98,6 +98,20 @@
 **How I solved it:** Created the terraform-learner IAM user, configured the tf AWS CLI profile correctly, and verified access using aws sts get-caller-identity --profile tf.
 
 **Next:** Week 1 review and documentation polish.
+
+## Day 7: Week 1 Review and Documentation
+
+**What I did:** Reviewed Days 1-6, completed a self-check, improved the README, organized project folders and prepared my first LinkedIn post.
+
+**What I learned:**
+- Documentation makes projects easier to understand and maintain.
+- Terraform and Git troubleshooting are areas I need more practice with.
+
+**Problem faced:** Repository cleanup and Git synchronization issues during the week.
+
+**How I solved it:** Fixed the repository step by step, removed metadata files and verified all changes before pushing.
+
+**Next:** Project 1: Notes API.
  
 
 | Day | Topic                                  |    Status    |
@@ -108,3 +122,15 @@
 |  4  | AWS account, budget alert, EC2 and SSH |     Done     |
 |  5  | IAM, AWS CLI and boto3 scan            |     Done     |
 |  6  | Terraform basics (local and S3)        |     Done     |
+|  7  | Week 1 review and documentation        |     Done     |
+
+
+## Week 2 plan
+
+- Day 8: Project 1 start, FastAPI or Flask, a Notes API with 3 endpoints
+- Day 9: SQLite storage, test with curl
+- Day 10: Dockerfile, run in a container
+- Day 11: GitHub Actions: build and test on every push
+- Day 12: Deploy on EC2 (create, deploy, destroy the same day)
+- Day 13: Terraform for the EC2 setup
+- Day 14: Week 2 review and Post 2
