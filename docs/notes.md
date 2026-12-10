@@ -1,4 +1,3 @@
-```markdown
 ## Day 1: Environment Setup
 
 **What I did:** Set up my GitHub profile, created the devops-cloud-journey repository, installed Git and Ubuntu (WSL), and practiced basic Linux commands.
@@ -84,29 +83,28 @@
 **Next:** Day 6: Terraform basics.
 
 
-## Day 6: Terraform Basics and AWS S3 Infrastructure as Code
+## Day 6: Terraform Basics
 
-**What I did:** Installed Terraform on Ubuntu (WSL), updated `.gitignore` to exclude state and provider files, practiced local file workflows (`init`, `validate`, `plan`, `apply`, `destroy`), configured a least-privilege IAM user (`terraform-learner` with `AmazonS3FullAccess`) under AWS CLI profile `tf`, and provisioned and destroyed a private, versioned AWS S3 bucket (`aws_s3_bucket`, `aws_s3_bucket_public_access_block`, `aws_s3_bucket_versioning`).
+**What I did:** Installed Terraform and practiced the init, validate, plan, apply and destroy workflow, first with a local file and then with a real AWS S3 bucket. Created a separate least-privilege IAM user (S3 access only) for Terraform and destroyed all resources after testing.
 
 **What I learned:**
-- Terraform manages infrastructure declaratively using `.tf` configuration files and tracks live resources in `terraform.tfstate`.
-- Always run `terraform plan` before `terraform apply` to preview changes safely.
-- State files (`.tfstate`), `.terraform/` directories, and credentials must be excluded via `.gitignore` and never pushed to GitHub.
-- Running `terraform destroy` cleans up all provisioned cloud resources to maintain $0.00 billing.
+- terraform plan previews changes before they happen.
+- Terraform state tracks resources managed by Terraform.
+- Least-privilege IAM users reduce risk and improve security.
+- Terraform can detect configuration drift and recreate missing resources.
 
-**Problem faced:** `terraform plan` failed with a `No valid credential sources found` error because the AWS provider block was not linked to the `tf` CLI profile.
+**Problem faced:** Terraform setup was initially confusing, especially configuring the AWS profile for Terraform.
 
-**How I solved it:** Added `profile = "tf"` inside the `provider "aws"` block in `main.tf`, verified credentials with `aws sts get-caller-identity --profile tf`, applied the S3 resources, and destroyed them after verification.
+**How I solved it:** Created the terraform-learner IAM user, configured the tf AWS CLI profile correctly, and verified access using aws sts get-caller-identity --profile tf.
 
-**Next:** Day 7: Terraform variables, outputs, and EC2 provisioning.
+**Next:** Week 1 review and documentation polish.
+ 
 
-
-| Day | Topic                                     | Status |
-|-----|-------------------------------------------|--------|
-|  1  | Setup: GitHub, Git, Ubuntu (WSL)          |  Done  |
-|  2  | Linux and Git practice, networking        |  Done  |
-|  3  | Python basics, mock idle checker          |  Done  |
-|  4  | AWS account, budget alert, EC2 and SSH    |  Done  |
-|  5  | IAM, AWS CLI and boto3 scan               |  Done  |
-|  6  | Terraform basics and AWS S3 IaC           |  Done  |
-
+| Day | Topic                                  |    Status    |
+|-------------------------------------------------------------|
+|  1  | Setup: GitHub, Git, Ubuntu (WSL)       |     Done     |
+|  2  | Linux and Git practice, networking     |     Done     |
+|  3  | Python basics, mock idle checker       |     Done     |
+|  4  | AWS account, budget alert, EC2 and SSH |     Done     |
+|  5  | IAM, AWS CLI and boto3 scan            |     Done     |
+|  6  | Terraform basics (local and S3)        |     Done     |
