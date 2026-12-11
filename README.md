@@ -1,7 +1,7 @@
 # DevOps & Cloud Journey
 
 BSc CS final-year student learning DevOps and Cloud from scratch, in public.
-Goal: build 3 projects in 3 months, ending with **Cloud Waste Guard**, a tool that finds wasted spend in AWS accounts.
+Goal: learn DevOps and Cloud by building practical projects in public, with a long-term goal of creating **Cloud Waste Guard**.
 
 ## Progress
 
@@ -15,12 +15,20 @@ Goal: build 3 projects in 3 months, ending with **Cloud Waste Guard**, a tool th
 | 6   | Terraform basics (local and S3)        | Done   |
 | 7   | Week 1 review and documentation        | Done   |
 
-## Projects
-| # | Project                                  | Status |
-|---|------------------------------------------|--------|
-| 1 | Notes API (Docker, AWS, GitHub Actions)  |  Next  |
-| 2 | Terraform and monitoring                 | Started (basics done)  |
-| 3 | Cloud Waste Guard (read-only scan, savings estimate, approval before action)                                 | Planned |​‌
+
+## Current Focus
+
+### Project 1: Notes API (In Progress)
+
+A FastAPI project that will gradually evolve with:
+- SQLite storage
+- Docker
+- GitHub Actions
+- AWS deployment
+## Future Ideas
+
+- Terraform and monitoring
+- Cloud Waste Guard
             
 
 ## Skills practiced so far
