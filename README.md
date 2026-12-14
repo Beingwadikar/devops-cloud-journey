@@ -1,7 +1,7 @@
 # DevOps & Cloud Journey
 
 BSc CS final-year student learning DevOps and Cloud from scratch, in public.
-Goal: learn DevOps and Cloud by building practical projects in public, with a long-term goal of creating **Cloud Waste Guard**.
+Goal: learn DevOps and Cloud through hands-on projects, documentation and consistent practice.
 
 ## Progress
 
@@ -25,33 +25,18 @@ A FastAPI project that will gradually evolve with:
 - Docker
 - GitHub Actions
 - AWS deployment
-## Future Ideas
-
-- Terraform and monitoring
-- Cloud Waste Guard
             
 
 ## Skills practiced so far
 Linux, Git, Python, AWS (EC2, IAM, S3), AWS CLI, boto3, Terraform
 
-## Planned design: Cloud Waste Guard
-```mermaid
-flowchart LR
-  A[AWS account] -->|read-only role| B[Python + boto3 scanner]
-  B --> C[Findings: idle EC2, unattached EBS, unused IPs]
-  C --> D[Savings estimate and risk score]
-  D --> E{Human approval}
-  E -->|approved| F[Fix with audit log]
-  E -->|rejected| G[No action]
-```
 
 ## Repository layout
-- `docs/`: daily notes, week reviews, runbooks, screenshots
-- `python-basics/`: first Python programs
-- `aws-practice/`: boto3 read-only scan
-- `project-2-terraform/`: Terraform practice
-- `project-1-notes-api/`: coming next
-- `project-3-cloud-waste-guard/`: coming later
+- docs/: daily notes, week reviews, runbooks, screenshots
+- python-basics/: first Python programs
+- aws-practice/: boto3 read-only scan
+- project-1-notes-api/: Notes API (in progress)
+- project-2-terraform/: Terraform practice
 
 ## Working principles
 - Read-only by default, approval before any change
