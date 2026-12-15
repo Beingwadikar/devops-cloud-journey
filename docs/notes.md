@@ -1,3 +1,4 @@
+## Week 1
 ## Day 1: Environment Setup
 
 **What I did:** Set up my GitHub profile, created the devops-cloud-journey repository, installed Git and Ubuntu (WSL), and practiced basic Linux commands.
@@ -112,17 +113,6 @@
 **How I solved it:** Fixed the repository step by step, removed metadata files and verified all changes before pushing.
 
 **Next:** Project 1: Notes API.
- 
-
-| Day | Topic                                  |    Status    |
-|-------------------------------------------------------------|
-|  1  | Setup: GitHub, Git, Ubuntu (WSL)       |     Done     |
-|  2  | Linux and Git practice, networking     |     Done     |
-|  3  | Python basics, mock idle checker       |     Done     |
-|  4  | AWS account, budget alert, EC2 and SSH |     Done     |
-|  5  | IAM, AWS CLI and boto3 scan            |     Done     |
-|  6  | Terraform basics (local and S3)        |     Done     |
-|  7  | Week 1 review and documentation        |     Done     |
 
 
 ## Week 2 plan
@@ -134,3 +124,22 @@
 - Day 12: Deploy on EC2 (create, deploy, destroy the same day)
 - Day 13: Terraform for the EC2 setup
 - Day 14: Week 2 review and Post 2
+
+
+## Week 2
+
+## Day 8: Notes API with FastAPI
+
+**What I did:** Created Project 1, built a FastAPI Notes API with health, create, list and delete endpoints, tested it using curl and the Swagger UI, and wrote 5 automated tests with pytest.
+
+**What I learned:**
+- An endpoint is a specific API URL, and HTTP methods such as GET, POST and DELETE define what action is performed.
+- Status codes help explain API responses. For example, 201 means created, 204 means successful with no content, 404 means not found and 422 means validation failed.
+- Automated tests help verify that code still behaves correctly after changes.
+
+**Problem faced:** Pytest initially discovered 0 tests because my test file was empty.
+
+**How I solved it:** Added the required test cases to test_main.py and ran pytest again until all 5 tests passed.
+
+**Next:** Day 9: Store notes in SQLite so data survives a restart.
+
