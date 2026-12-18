@@ -11,3 +11,4 @@ aws-practice/.venv/
 *.tfvars.json
 .terraformrc
 terraform.rc
+__pycache__/

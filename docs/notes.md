@@ -143,3 +143,17 @@
 
 **Next:** Day 9: Store notes in SQLite so data survives a restart.
 
+## Day 9: Notes API with SQLite
+
+**What I did:** Replaced in-memory note storage with SQLite and separated database operations into db.py. Verified that notes persist after restarting the API and completed 8 automated tests.
+
+**What I learned:**
+- SQLite stores data in a database file, allowing notes to survive server restarts.
+- Parameterized SQL queries help prevent SQL injection.
+- Temporary test databases keep tests isolated from application data.
+
+**Problem faced:** Notes initially disappeared after restarting the server because main.py still used in-memory storage.
+
+**How I solved it:** Updated main.py to use db.py, repeated the persistence test, and verified that all 8 automated tests passed.
+
+**Next:** Package the Notes API using Docker.

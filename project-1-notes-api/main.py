@@ -1,7 +1,22 @@
+from contextlib import asynccontextmanager
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
-app = FastAPI(title="Notes API", version="0.1.0")
+import db
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    db.init_db()
+    yield
+
+
+app = FastAPI(
+    title="Notes API",
+    version="0.2.0",
+    lifespan=lifespan
+)
 
 
 class NoteIn(BaseModel):
@@ -12,10 +27,6 @@ class Note(NoteIn):
     id: int
 
 
-notes: dict[int, Note] = {}
-next_id = 1
-
-
 @app.get("/health")
 def health():
     return {"status": "ok"}
@@ -23,20 +34,23 @@ def health():
 
 @app.post("/notes", response_model=Note, status_code=201)
 def create_note(payload: NoteIn):
-    global next_id
-    note = Note(id=next_id, text=payload.text)
-    notes[next_id] = note
-    next_id += 1
-    return note
+    return db.add_note(payload.text)
 
 
 @app.get("/notes", response_model=list[Note])
 def list_notes():
-    return list(notes.values())
+    return db.list_notes()
+
+
+@app.get("/notes/{note_id}", response_model=Note)
+def get_note(note_id: int):
+    note = db.get_note(note_id)
+    if note is None:
+        raise HTTPException(status_code=404, detail="Note not found")
+    return note
 
 
 @app.delete("/notes/{note_id}", status_code=204)
 def delete_note(note_id: int):
-    if note_id not in notes:
+    if not db.delete_note(note_id):
         raise HTTPException(status_code=404, detail="Note not found")
-    del notes[note_id]
